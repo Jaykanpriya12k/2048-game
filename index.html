@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>2048</title>
+<meta name="description" content="A colorful 2048 sliding-tile puzzle game built with HTML, CSS and vanilla JavaScript.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo" aria-hidden="true">2048</div>
+  <div class="scores">
+    <div class="score" id="scoreBox"><small>Score</small><b id="score">0</b></div>
+    <div class="score"><small>Best</small><b id="best">0</b></div>
+  </div>
+</header>
+<p class="tag">Swipe anywhere to slide. Match numbers to merge them.</p>
+<div class="arena">
+<div class="board" id="board" aria-label="Game board">
+  <div class="grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="tiles" id="tiles"></div>
+  <div class="overlay" id="overlay" role="alertdialog" aria-live="polite">
+    <h2 id="ovTitle"></h2><p id="ovText"></p>
+    <div class="btns"><button class="ghost" id="keep">Keep going</button><button id="again">Play again</button></div>
+  </div>
+</div>
+<div class="dpad">
+  <button class="u" data-d="1" aria-label="Move up">↑</button>
+  <button class="l" data-d="0" aria-label="Move left">←</button>
+  <button class="r" data-d="2" aria-label="Move right">→</button>
+  <button class="d" data-d="3" aria-label="Move down">↓</button>
+</div>
+</div>
+<div class="btns"><button class="ghost" id="undo">Undo</button><button class="ghost" id="side" aria-label="Move arrow keys to the other side">⇄ Keys</button><button id="new">New game</button></div>
+<script src="script.js"></script>
+</body>
+</html>
